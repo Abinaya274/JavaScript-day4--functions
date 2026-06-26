@@ -1,0 +1,159 @@
+/* body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:350px;
+    margin:50px auto;
+    background:#fff;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 0 10px gray;
+    text-align:center;
+}
+
+h2{
+    color:#333;
+}
+
+input{
+    width:90%;
+    padding:10px;
+    margin:8px 0;
+    font-size:16px;
+}
+
+button{
+    padding:10px 20px;
+    background:#007BFF;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+#result{
+    margin-top:20px;
+    font-size:18px;
+    font-weight:bold;
+} */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+body{
+
+    height:100vh;
+    background-image:
+    linear-gradient(rgba(255,255,255,0.7),
+    rgba(255,255,255,0.7)),
+    url("https://opengameart.org/sites/default/files/school.png");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+
+.container{
+
+    width:420px;
+    background:white;
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 0 20px gray;
+
+    text-align:center;
+
+}
+
+
+h1{
+
+    color:#1a237e;
+    margin-bottom:20px;
+
+}
+
+
+.form-box{
+
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+
+}
+
+
+label{
+
+    text-align:left;
+    font-weight:bold;
+
+}
+
+
+input{
+
+    padding:10px;
+    border-radius:8px;
+    border:1px solid gray;
+    font-size:16px;
+
+}
+
+
+button{
+
+    padding:12px;
+
+    background:#1a73e8;
+    color:white;
+
+    border:none;
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+
+button:hover{
+
+    background:#0d47a1;
+
+}
+
+
+.result-box{
+
+    margin-top:20px;
+
+    padding:15px;
+
+    background:#e8f5e9;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+}
